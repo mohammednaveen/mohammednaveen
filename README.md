@@ -8,7 +8,7 @@
 <!-- Pixel-art Header -->
 <p align="center">
   <img
-    src="./banner.gif"
+    src="./assets/banner.gif"
     alt="Pixel-art developer workspace with code, coffee and plants"
     width="100%"
   />
@@ -102,7 +102,7 @@ Actively exploring this broader tech landscape. If you ever come across a proble
 <!--personal svg-->
 <p align="center">
   <img
-    src="./boxing.svg"
+    src="./assets/boxing.svg"
     alt="Two pixel-art boxers sparring in an animated boxing ring"
     width="800"
   />
